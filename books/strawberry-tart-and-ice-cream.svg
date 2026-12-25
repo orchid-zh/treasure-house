@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f3"/>
+      <stop offset="1" stop-color="#ffdfe5"/>
+    </linearGradient>
+    <linearGradient id="tartCrust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99548"/>
+      <stop offset="1" stop-color="#9d5428"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf1"/>
+      <stop offset="1" stop-color="#f6dfcf"/>
+    </linearGradient>
+    <linearGradient id="iceCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffcad1"/>
+      <stop offset="1" stop-color="#ef8fa1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".22"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="690" rx="500" ry="55" fill="#d9a9ad" opacity=".28"/>
+
+  <!-- Strawberry tart -->
+  <g filter="url(#shadow)">
+    <ellipse cx="390" cy="645" rx="215" ry="50" fill="#b87973" opacity=".35"/>
+    <path d="M190 535 Q390 685 590 535 L560 575 Q390 735 220 575 Z" fill="url(#tartCrust)" stroke="#74401f" stroke-width="8"/>
+    <ellipse cx="390" cy="525" rx="200" ry="62" fill="#e4ad67" stroke="#74401f" stroke-width="8"/>
+    <ellipse cx="390" cy="517" rx="174" ry="48" fill="#fff4d8"/>
+
+    <!-- tart cream -->
+    <ellipse cx="390" cy="508" rx="158" ry="39" fill="url(#cream)"/>
+
+    <!-- strawberries on tart -->
+    <g stroke="#b91e35" stroke-width="5">
+      <g transform="translate(295 485) rotate(-18)">
+        <path d="M0 8 Q0 55 28 78 Q56 55 56 8 Q28 -8 0 8Z" fill="#ef3652"/>
+        <path d="M28 2 L8 -12 L24 -4 L29 -22 L35 -4 L53 -13 L43 4 Z" fill="#55a94f"/>
+      </g>
+      <g transform="translate(370 448)">
+        <path d="M0 8 Q0 55 28 78 Q56 55 56 8 Q28 -8 0 8Z" fill="#f04458"/>
+        <path d="M28 2 L8 -12 L24 -4 L29 -22 L35 -4 L53 -13 L43 4 Z" fill="#55a94f"/>
+      </g>
+      <g transform="translate(455 485) rotate(18)">
+        <path d="M0 8 Q0 55 28 78 Q56 55 56 8 Q28 -8 0 8Z" fill="#ef3652"/>
+        <path d="M28 2 L8 -12 L24 -4 L29 -22 L35 -4 L53 -13 L43 4 Z" fill="#55a94f"/>
+      </g>
+    </g>
+    <g fill="#ffd27d" opacity=".9">
+      <circle cx="319" cy="530" r="3"/><circle cx="346" cy="518" r="3"/><circle cx="398" cy="500" r="3"/>
+      <circle cx="433" cy="520" r="3"/><circle cx="478" cy="533" r="3"/><circle cx="401" cy="544" r="3"/>
+    </g>
+  </g>
+
+  <!-- Strawberry ice cream -->
+  <g filter="url(#shadow)">
+    <ellipse cx="865" cy="665" rx="170" ry="42" fill="#a96f67" opacity=".32"/>
+    <!-- cone -->
+    <path d="M760 470 L970 470 L865 690 Z" fill="#d99a50" stroke="#965e32" stroke-width="8"/>
+    <path d="M783 504 L947 504 M804 540 L925 540 M824 580 L905 580 M790 482 L915 648 M940 480 L817 648"
+          stroke="#b7783c" stroke-width="5" opacity=".75"/>
+    <ellipse cx="865" cy="474" rx="105" ry="28" fill="#c9823e" stroke="#965e32" stroke-width="8"/>
+
+    <!-- scoops -->
+    <path d="M760 475 Q748 400 816 388 Q826 314 891 322 Q962 320 976 392 Q1028 413 986 475 Q965 505 914 488 Q866 510 817 488 Q778 506 760 475Z"
+          fill="url(#iceCream)" stroke="#d96f86" stroke-width="7"/>
+    <circle cx="798" cy="444" r="7" fill="#b91e35" opacity=".45"/>
+    <circle cx="854" cy="386" r="7" fill="#b91e35" opacity=".45"/>
+    <circle cx="917" cy="422" r="7" fill="#b91e35" opacity=".45"/>
+    <circle cx="957" cy="456" r="6" fill="#b91e35" opacity=".45"/>
+    <ellipse cx="842" cy="444" rx="34" ry="18" fill="#ffd7dc" opacity=".45" transform="rotate(-25 842 444)"/>
+
+    <!-- strawberry topping -->
+    <g transform="translate(870 295) scale(.78)" stroke="#b91e35" stroke-width="7">
+      <path d="M0 8 Q0 55 28 78 Q56 55 56 8 Q28 -8 0 8Z" fill="#ef3652"/>
+      <path d="M28 2 L8 -12 L24 -4 L29 -22 L35 -4 L53 -13 L43 4 Z" fill="#55a94f"/>
+    </g>
+  </g>
+
+  <text x="600" y="105" text-anchor="middle" fill="#a63d53" font-family="Georgia, serif" font-size="54" font-weight="bold">草莓甜品时光</text>
+  <text x="600" y="155" text-anchor="middle" fill="#b56b78" font-family="sans-serif" font-size="24">草莓味蛋挞 · 草莓味冰激凌</text>
+</svg>
